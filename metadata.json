@@ -1,0 +1,5 @@
+{
+  "name": "Dynamic Homework Checklist",
+  "description": "A week-by-week dynamic homework checklist calendar that automatically highlights the current week. It allows students to track their assignment completion, with progress saved locally.",
+  "requestFramePermissions": []
+}
